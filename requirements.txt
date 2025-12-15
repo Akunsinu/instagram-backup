@@ -1,0 +1,6 @@
+requests>=2.28.0
+urllib3>=1.26.0
+
+# GUI dependencies (for instagram_backup_gui.py)
+customtkinter>=5.2.0
+Pillow>=9.0.0
